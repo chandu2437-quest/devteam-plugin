@@ -5,6 +5,12 @@
 <h1 align="center">DevTeam</h1>
 
 <p align="center">
+  <a href="https://github.com/lunar-lantern-781/squadwright/releases"><img src="https://img.shields.io/github/v/release/lunar-lantern-781/squadwright?color=E8833A&label=release" alt="Latest release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-1C2736" alt="MIT license"></a>
+  <img src="https://img.shields.io/badge/Claude%20Code-plugin-1C2736" alt="Claude Code plugin">
+</p>
+
+<p align="center">
   An AI product team for Claude Code, led by a Senior Architect.<br>
   It plans, designs, builds and tests your product in sprints, and asks you at every key decision.
 </p>
@@ -32,7 +38,6 @@ You need Claude Code and Node.js (for the Playwright browser the UX tester uses)
 /plugin install devteam@devteam-marketplace
 ```
 
-The repository is private: you need access to it and to be logged in to GitHub with git (for example `gh auth login`).
 To try a local copy instead: `claude --plugin-dir ./devteam`.
 
 ### 2. Kick off

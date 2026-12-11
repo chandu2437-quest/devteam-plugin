@@ -1,6 +1,6 @@
 {
   "name": "devteam",
-  "version": "0.11.0",
+  "version": "1.0.0",
   "description": "A senior-architect-led AI product team for new or partly built projects: plans, designs, builds and UX-tests in sprints, with a recommendation and your approval at every key decision.",
   "author": {
     "name": "cproduct-builder"
@@ -13,5 +13,7 @@
     "sprints",
     "ux"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "homepage": "https://github.com/lunar-lantern-781/squadwright",
+  "repository": "https://github.com/lunar-lantern-781/squadwright"
 }
