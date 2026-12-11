@@ -1,0 +1,14 @@
+{
+  "name": "devteam",
+  "version": "0.10.0",
+  "description": "A senior-architect-led AI product team for new or partly built projects: plans, designs, builds and UX-tests in sprints, with a recommendation and your approval at every key decision.",
+  "keywords": [
+    "agents",
+    "architecture",
+    "product",
+    "security",
+    "sprints",
+    "ux"
+  ],
+  "license": "MIT"
+}

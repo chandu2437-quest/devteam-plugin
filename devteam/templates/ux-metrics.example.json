@@ -1,0 +1,25 @@
+{
+  "sprint": "01",
+  "measured_by": "ux-test-engineer",
+  "journeys": [
+    {
+      "name": "Book a haircut",
+      "core": true,
+      "clicks": 3,
+      "keystrokes": 24,
+      "scrolls": 0,
+      "max_fields_in_step": 2,
+      "time_to_value_s": 38,
+      "a11y_critical": 0,
+      "dead_ends": 0
+    }
+  ],
+  "screens": [
+    {
+      "name": "Book",
+      "primary_actions": 1,
+      "primary_action_above_fold": true,
+      "words_above_fold": 85
+    }
+  ]
+}

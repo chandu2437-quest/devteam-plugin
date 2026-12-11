@@ -1,0 +1,21 @@
+{
+  "max_clicks_core_task": 3,
+  "max_keystrokes_core_task": 60,
+  "max_scrolls_core_task": 1,
+  "max_fields_per_step": 5,
+  "max_time_to_first_value_s": 60,
+  "max_a11y_critical": 0,
+  "max_dead_ends": 0,
+  "max_primary_actions_per_screen": 1,
+  "require_primary_action_above_fold": true,
+  "max_words_above_fold": 120,
+  "_counting_rules": {
+    "primary_actions": "Count the distinct things the screen visually pushes the user to do next: filled/high-emphasis buttons and links styled as buttons. A list or grid where the user picks one item (services, time slots, bookings) counts as ONE action. Per-row secondary actions styled as plain links, icon buttons or overflow menus do not count; a FILLED/high-emphasis button inside a row does count, once per screen. Navigation, footer and back links do not count.",
+    "primary_action_above_fold": "true if the screen's main next action, or the first field the user must fill, is fully visible without scrolling at BOTH 1440x900 and 390x844.",
+    "scrolls": "Number of times the user must scroll to reach the next thing they need during the journey, on the smaller viewport. Scrolling to browse a list voluntarily does not count.",
+    "words_above_fold": "Visible words in the first viewport at 390x844, excluding the browser UI.",
+    "clicks": "Pointer activations of buttons, links and controls (taps on mobile). Focusing a text field in order to type is NOT a click; typing is counted as keystrokes. Moving to the next field with Tab or Enter is free."
+  },
+  "exceptions": [],
+  "_exceptions_help": "Approved budget breaches only. Each: {name, metric, max, decision (decisions.md ref), expires_sprint}. The gate ignores entries without a decision and after expiry."
+}

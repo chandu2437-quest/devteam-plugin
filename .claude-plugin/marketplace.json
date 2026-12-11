@@ -1,0 +1,14 @@
+{
+  "name": "devteam-marketplace",
+  "description": "DevTeam: an architect-led AI product team for Claude Code.",
+  "owner": {
+    "name": "DevTeam"
+  },
+  "plugins": [
+    {
+      "name": "devteam",
+      "source": "./devteam",
+      "description": "A senior-architect-led AI product team that plans, designs and builds products in sprints."
+    }
+  ]
+}
