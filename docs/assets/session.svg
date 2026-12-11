@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="580" viewBox="0 0 960 580" role="img" aria-label="Example session: install, kickoff detects an existing project, onboarding finds security and UX issues, sprint-01 fixes them and commits">
+<title>Example session: install, kickoff detects an existing project, onboarding finds security and UX issues, sprint-01 fixes them and commits</title>
+<style>
+@keyframes k1{0%,2%{width:0}14%,92%{width:496px}97%,100%{width:0}}
+@keyframes k2{0%,2%{opacity:0.0}3%,92%{opacity:1}97%,100%{opacity:0.0}}
+@keyframes k3{0%,16%{opacity:0.0}17%,92%{opacity:1}97%,100%{opacity:0.0}}
+@keyframes k4{0%,18.2%{width:0}30.2%,92%{width:393px}97%,100%{width:0}}
+@keyframes k5{0%,18.2%{opacity:0.0}19.2%,92%{opacity:1}97%,100%{opacity:0.0}}
+@keyframes k6{0%,32.2%{opacity:0.0}33.2%,92%{opacity:1}97%,100%{opacity:0.0}}
+@keyframes k7{0%,34.400000000000006%{width:0}40.7%,92%{width:160px}97%,100%{width:0}}
+@keyframes k8{0%,34.400000000000006%{opacity:0.0}35.400000000000006%,92%{opacity:1}97%,100%{opacity:0.0}}
+@keyframes k9{0%,42.7%{opacity:0.0}43.7%,92%{opacity:1}97%,100%{opacity:0.0}}
+@keyframes k10{0%,44.900000000000006%{opacity:0.0}45.900000000000006%,92%{opacity:1}97%,100%{opacity:0.0}}
+@keyframes k11{0%,47.10000000000001%{opacity:0.0}48.10000000000001%,92%{opacity:1}97%,100%{opacity:0.0}}
+@keyframes k12{0%,49.30000000000001%{width:0}55.250000000000014%,92%{width:152px}97%,100%{width:0}}
+@keyframes k13{0%,49.30000000000001%{opacity:0.0}50.30000000000001%,92%{opacity:1}97%,100%{opacity:0.0}}
+@keyframes k14{0%,57.250000000000014%{opacity:0.0}58.250000000000014%,92%{opacity:1}97%,100%{opacity:0.0}}
+@keyframes k15{0%,59.45000000000002%{opacity:0.0}60.45000000000002%,92%{opacity:1}97%,100%{opacity:0.0}}
+@keyframes k16{0%,61.65000000000002%{opacity:0.0}62.65000000000002%,92%{opacity:1}97%,100%{opacity:0.0}}
+@keyframes k17{0%,63.85000000000002%{opacity:0.0}64.85000000000002%,92%{opacity:1}97%,100%{opacity:0.0}}
+@keyframes k18{0%,66.05000000000003%{width:0}72.00000000000003%,92%{width:152px}97%,100%{width:0}}
+@keyframes k19{0%,66.05000000000003%{opacity:0.0}67.05000000000003%,92%{opacity:1}97%,100%{opacity:0.0}}
+@keyframes k20{0%,74.00000000000003%{opacity:0.0}75.00000000000003%,92%{opacity:1}97%,100%{opacity:0.0}}
+@keyframes k21{0%,76.20000000000003%{opacity:0.0}77.20000000000003%,92%{opacity:1}97%,100%{opacity:0.0}}
+@keyframes k22{0%,78.40000000000003%{opacity:0.0}79.40000000000003%,92%{opacity:1}97%,100%{opacity:0.0}}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs>
+  <pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#26344A" stroke-width="1"/></pattern>
+</defs>
+<rect width="960" height="580" rx="16" fill="#1C2736"/>
+<rect width="960" height="580" rx="16" fill="url(#g)"/>
+<rect x="0" y="0" width="960" height="40" rx="16" fill="#151E2A"/><rect x="0" y="24" width="960" height="16" fill="#151E2A"/>
+<circle cx="24" cy="20" r="6" fill="#E5675B"/>
+<circle cx="44" cy="20" r="6" fill="#E8B23A"/>
+<circle cx="64" cy="20" r="6" fill="#7FB685"/>
+<text x="480.0" y="25" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8C9AAE">claude: example session (existing project)</text>
+<clipPath id="c1"><rect x="40" y="60" height="22" style="animation:k1 24s steps(57, end) infinite" width="496"/></clipPath>
+<g style="animation:k2 24s linear infinite"><text x="40" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#E8833A" clip-path="url(#c1)">&gt; <tspan fill="#F2EBDD">/plugin marketplace add lunar-lantern-781/squadwright</tspan></text></g>
+<text x="57.2" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8C9AAE" style="animation:k3 24s linear infinite" xml:space="preserve"><tspan fill="#7FB685">✓ added marketplace devteam-marketplace</tspan></text>
+<clipPath id="c2"><rect x="40" y="118" height="22" style="animation:k4 24s steps(45, end) infinite" width="393"/></clipPath>
+<g style="animation:k5 24s linear infinite"><text x="40" y="134" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#E8833A" clip-path="url(#c2)">&gt; <tspan fill="#F2EBDD">/plugin install devteam@devteam-marketplace</tspan></text></g>
+<text x="57.2" y="162" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8C9AAE" style="animation:k6 24s linear infinite" xml:space="preserve"><tspan fill="#7FB685">✓ installed devteam: 12 agents, 2 skills</tspan></text>
+<clipPath id="c3"><rect x="40" y="180" height="22" style="animation:k7 24s steps(18, end) infinite" width="160"/></clipPath>
+<g style="animation:k8 24s linear infinite"><text x="40" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#E8833A" clip-path="url(#c3)">&gt; <tspan fill="#F2EBDD">/devteam:kickoff</tspan></text></g>
+<text x="57.2" y="224" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8C9AAE" style="animation:k9 24s linear infinite" xml:space="preserve">Found: TypeScript app · 50 files · 1 commit · tests in tests/</text>
+<text x="57.2" y="248" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8C9AAE" style="animation:k10 24s linear infinite" xml:space="preserve"><tspan fill="#E8833A">? </tspan><tspan fill="#F2EBDD">New product or existing project?</tspan></text>
+<text x="57.2" y="272" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8C9AAE" style="animation:k11 24s linear infinite" xml:space="preserve"><tspan fill="#F2EBDD">  ● Existing, partly built project (Recommended)</tspan></text>
+<clipPath id="c4"><rect x="40" y="290" height="22" style="animation:k12 24s steps(17, end) infinite" width="152"/></clipPath>
+<g style="animation:k13 24s linear infinite"><text x="40" y="306" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#E8833A" clip-path="url(#c4)">&gt; <tspan fill="#F2EBDD">/devteam:sprint</tspan></text></g>
+<text x="57.2" y="334" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8C9AAE" style="animation:k14 24s linear infinite" xml:space="preserve">Onboard sprint · 7 audits in parallel · nothing in your code changes</text>
+<text x="57.2" y="358" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8C9AAE" style="animation:k15 24s linear infinite" xml:space="preserve"><tspan fill="#E8833A">! security baseline  </tspan>2 High: forgeable owner login, booking spam</text>
+<text x="57.2" y="382" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8C9AAE" style="animation:k16 24s linear infinite" xml:space="preserve"><tspan fill="#E8833A">! UX baseline        </tspan>booking takes 5 clicks (budget 3)</text>
+<text x="57.2" y="406" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8C9AAE" style="animation:k17 24s linear infinite" xml:space="preserve"><tspan fill="#E8833A">? </tspan><tspan fill="#F2EBDD">Plan: ● fix security first, then UX (Recommended)</tspan></text>
+<clipPath id="c5"><rect x="40" y="424" height="22" style="animation:k18 24s steps(17, end) infinite" width="152"/></clipPath>
+<g style="animation:k19 24s linear infinite"><text x="40" y="440" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#E8833A" clip-path="url(#c5)">&gt; <tspan fill="#F2EBDD">/devteam:sprint</tspan></text></g>
+<text x="57.2" y="468" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8C9AAE" style="animation:k20 24s linear infinite" xml:space="preserve">sprint-01 · backend-dev, frontend-dev · 3 stories</text>
+<text x="57.2" y="492" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8C9AAE" style="animation:k21 24s linear infinite" xml:space="preserve"><tspan fill="#7FB685">✓ </tspan>code review  <tspan fill="#7FB685">✓ </tspan>security: Pass  <tspan fill="#7FB685">✓ </tspan>UX gate: 3 clicks  <tspan fill="#7FB685">✓ </tspan>check guard</text>
+<text x="57.2" y="516" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8C9AAE" style="animation:k22 24s linear infinite" xml:space="preserve"><tspan fill="#7FB685">✓ committed  </tspan><tspan fill="#F2EBDD">devteam: sprint-01 — fail-closed config, booking hardening</tspan></text>
+</svg>

@@ -1,51 +1,104 @@
-# DevTeam: a Claude Code plugin
+<p align="center">
+  <img src="devteam/.claude-plugin/icon.png" width="96" alt="DevTeam icon: a drafting set square with stacked building blocks">
+</p>
 
-An AI product team led by a Senior Architect. It plans, designs and builds your product in sprints. At every key decision it gives you a recommendation and you decide.
+<h1 align="center">DevTeam</h1>
 
-## Try it locally
+<p align="center">
+  An AI product team for Claude Code, led by a Senior Architect.<br>
+  It plans, designs, builds and tests your product in sprints, and asks you at every key decision.
+</p>
 
-```bash
-claude --plugin-dir "./devteam"
+<p align="center">
+  <img src="docs/assets/how-it-works.svg" alt="How DevTeam works: kickoff detects a new or existing project. New products go through Discover, Architect and Design; existing projects go through an Onboard sprint. Both lead to build sprints, where every sprint runs plan, build, code review, security, UX gate, check guard and commit, and is blocked until every check passes." width="100%">
+</p>
+
+- **Works on new and half-built projects.** Kickoff looks at your folder and recommends the right path.
+- **You stay in charge.** Every important choice comes as a short decision card with a recommended option; nothing paid, risky or hard to undo happens without your yes.
+- **Quality is enforced, not promised.** A sprint can't close until code review, security tests, the UX gate and the check guard all pass.
+
+## How to use it
+
+<p align="center">
+  <img src="docs/assets/session.svg" alt="Example session: add the marketplace, install devteam, run /devteam:kickoff which detects an existing TypeScript app and recommends the existing-project path, then /devteam:sprint runs the onboarding audits and finds 2 High security issues and a 5-click booking flow, then the next /devteam:sprint fixes them, passes code review, security, the UX gate at 3 clicks and the check guard, and commits." width="100%">
+</p>
+
+### 1. Install
+
+You need Claude Code and Node.js (for the Playwright browser the UX tester uses). In Claude Code:
+
 ```
-
-Then in Claude Code:
-
-```
-/devteam:kickoff     # short interview, creates .devteam/
-/devteam:sprint      # runs the next sprint
-```
-
-## New or existing projects
-
-Kickoff looks at the folder first and recommends a mode, which you confirm:
-
-- **New product:** Discover → Architect → Design → build sprints.
-- **Existing, partly built project:** an **Onboard sprint** documents the code as it is, reconstructs the product spec, extracts the current design tokens, reviews code health, lists existing costs and licenses, and measures a UX baseline. Nothing in your code changes during onboarding. Then you choose the plan; the recommended option is always the smallest change that reaches your goal, never a rewrite by default. Agents follow your project's existing conventions.
-
-## Install from this marketplace
-
-```
-/plugin marketplace add <path-or-git-url-of-this-repo>
+/plugin marketplace add lunar-lantern-781/squadwright
 /plugin install devteam@devteam-marketplace
 ```
 
-## Team (v0.6)
+The repository is private: you need access to it and to be logged in to GitHub with git (for example `gh auth login`).
+To try a local copy instead: `claude --plugin-dir ./devteam`.
 
-| Agent | Sprint | Job |
+### 2. Kick off
+
+Open Claude Code in your project folder (empty or existing) and run:
+
+```
+/devteam:kickoff
+```
+
+It looks at the folder, recommends **new product** or **existing project**, and asks up to four short questions:
+what you're building and for whom, the goal, what must not change, and your monthly budget cap for paid services.
+It then creates a `.devteam/` folder: the team's shared memory (brief, decisions, plans, reports).
+
+### 3. Run sprints
+
+```
+/devteam:sprint
+```
+
+Run it again for each next sprint. The Architect picks up where the last one stopped.
+
+| Your project | First sprints | Then |
 |---|---|---|
-| Senior Architect (`sprint` skill) | all | Plans, hires, runs decision gates |
-| `product-strategist` | 0 | Competitors, gaps, differentiators, PRD |
-| `product-manager` | 0+ | Roadmap, prioritised stories with acceptance criteria, sprint review |
-| `system-designer` | 1 | Stack options (recommended default), structure, ADRs, scaffold |
-| `ui-ux-designer` | 2+ | Product-specific direction, tokens, mockups that don't look AI-made |
-| `frontend-dev` | 3+ | UI stories built to the tokens, every state, accessible, testable |
-| `backend-dev` | 3+ | APIs, data, migrations, auth; secure and scale-ready |
-| `code-reviewer` | 3+ | Read-only review ranked by severity, with a ship verdict |
-| `ux-test-engineer` | 3+ | Playwright journeys as a user: clicks, keystrokes, fields, dead ends, a11y |
-| `attention-analyst` | 2+ | Five-second test, cognitive load per screen, competitor benchmark |
-| `security-engineer` | 1+ | Threat model, authentication & authorization design, OWASP review, local auth/IDOR/injection tests, dependency and secrets audit |
-| `budget-controller` | 1+ | Cost of every paid service/license now and at 10×, ledger vs cap, OSS license audit |
-| `staffing-manager` | every sprint | Checks each department for overload and skill gaps; writes hire briefs |
+| New | **Discover** (research, product spec) → **Architect** (stack, standards, security design, scaffold) → **Design** (2–3 directions to pick from) | Build sprints |
+| Existing | **Onboard**: audits code, security, UX, costs and licenses as they are. Nothing in your code changes | Build sprints |
+
+### 4. Answer the decision cards
+
+When the team needs you, you get a card like this and pick an option:
+
+```
+### Decision: hosting
+| Option              | Good for                   | Cost / risk               |
+|---------------------|----------------------------|---------------------------|
+| A (Recommended)     | ...                        | $0 now, $7/mo at 10×      |
+| B                   | ...                        | ...                       |
+Why A: one paragraph, tied to your product.
+```
+
+Every answer is logged in `.devteam/decisions.md`. If you pick a non-recommended option, the team carries it through without re-arguing it.
+
+### 5. Review and commit
+
+At the end of each sprint you get a short summary (what shipped, decisions, risks, next sprint) and are asked whether to commit.
+Nothing is ever pushed for you.
+
+**Rough cost**, from our test runs: about $11–16 for a new product through design plus one build sprint, about $13.50 for onboarding plus one build sprint.
+
+## The team
+
+| Agent | When | Job |
+|---|---|---|
+| Senior Architect (`sprint` skill) | always | Plans, hires, runs the decision cards and gates |
+| `product-strategist` | Discover | Competitors, gaps, differentiators, product spec |
+| `product-manager` | every sprint | Roadmap, prioritised stories with acceptance criteria, sprint review |
+| `system-designer` | Architect, Onboard | Stack options, standards, structure, ADRs, scaffold |
+| `ui-ux-designer` | Design | A direction from your product, tokens, mockups that don't look AI-made |
+| `frontend-dev` | build | UI built to the tokens, every state, accessible, testable |
+| `backend-dev` | build | APIs, data, migrations, auth; secure and scale-ready |
+| `code-reviewer` | build | Severity-ranked review with a ship verdict |
+| `security-engineer` | Architect, build | Auth design, OWASP review, local attack tests, secrets and dependency audit |
+| `ux-test-engineer` | build | Playwright journeys as a user: clicks, keystrokes, scrolls, dead ends, a11y |
+| `attention-analyst` | Design, build | Five-second test, cognitive load per screen, competitor benchmark |
+| `budget-controller` | Architect, as needed | Cost of every paid service now and at 10×, ledger against your cap, license audit |
+| `staffing-manager` | every sprint | Finds overload and skill gaps; recommends hires with ready role briefs |
 
 ## Engineering standards
 
@@ -134,8 +187,10 @@ claude plugin eval ./devteam --runs 2 --scaffold --allow-tools Bash Write Edit W
 The default run also scores a no-plugin baseline. In the last run every case scored 1.00 with the
 plugin (2 runs each) and 0 to 0.83 without it. `--ablation none` halves the cost.
 
-## Roadmap
-- v1.0: icon, publish the marketplace repo
+## Maintaining this README
+
+The two animations are generated: edit and run `python3 docs/tools/make_animations.py`. They are plain SVG with CSS
+animation (no scripts or external fonts) and show the finished picture to readers who prefer reduced motion.
 
 ## License
 MIT

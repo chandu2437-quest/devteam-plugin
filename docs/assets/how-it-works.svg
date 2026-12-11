@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="470" viewBox="0 0 960 470" role="img" aria-label="How DevTeam works: kickoff, new or existing project, then build sprints with review, security, UX and check gates">
+<title>How DevTeam works: kickoff, new or existing project, then build sprints with review, security, UX and check gates</title>
+<style>
+@keyframes k1{0%,2%{opacity:0.18}6%,90%{opacity:1}96%,100%{opacity:0.18}}
+@keyframes k2{0%,7%{stroke-dashoffset:60}13%,90%{stroke-dashoffset:0}96%,100%{stroke-dashoffset:60}}
+@keyframes k3{0%,7%{stroke-dashoffset:60}13%,90%{stroke-dashoffset:0}96%,100%{stroke-dashoffset:60}}
+@keyframes k4{0%,11%{opacity:0.18}15%,90%{opacity:1}96%,100%{opacity:0.18}}
+@keyframes k5{0%,15%{stroke-dashoffset:64}21%,90%{stroke-dashoffset:0}96%,100%{stroke-dashoffset:64}}
+@keyframes k6{0%,15%{opacity:0.0}19%,90%{opacity:1}96%,100%{opacity:0.0}}
+@keyframes k7{0%,19%{opacity:0.18}23%,90%{opacity:1}96%,100%{opacity:0.18}}
+@keyframes k8{0%,23%{stroke-dashoffset:64}29%,90%{stroke-dashoffset:0}96%,100%{stroke-dashoffset:64}}
+@keyframes k9{0%,23%{opacity:0.0}27%,90%{opacity:1}96%,100%{opacity:0.0}}
+@keyframes k10{0%,27%{opacity:0.18}31%,90%{opacity:1}96%,100%{opacity:0.18}}
+@keyframes k11{0%,11%{opacity:0.18}15%,90%{opacity:1}96%,100%{opacity:0.18}}
+@keyframes k12{0%,31%{stroke-dashoffset:70}37%,90%{stroke-dashoffset:0}96%,100%{stroke-dashoffset:70}}
+@keyframes k13{0%,31%{stroke-dashoffset:70}37%,90%{stroke-dashoffset:0}96%,100%{stroke-dashoffset:70}}
+@keyframes k14{0%,31%{opacity:0.0}35%,90%{opacity:1}96%,100%{opacity:0.0}}
+@keyframes k15{0%,31%{opacity:0.0}35%,90%{opacity:1}96%,100%{opacity:0.0}}
+@keyframes k16{0%,36%{opacity:0.18}40%,90%{opacity:1}96%,100%{opacity:0.18}}
+@keyframes k17{0%,42%{opacity:0.2}46%,90%{opacity:1}96%,100%{opacity:0.2}}
+@keyframes k18{0%,45%{opacity:0.0}49%,90%{opacity:1}96%,100%{opacity:0.0}}
+@keyframes k19{0%,48%{opacity:0.2}52%,90%{opacity:1}96%,100%{opacity:0.2}}
+@keyframes k20{0%,51%{opacity:0.0}55%,90%{opacity:1}96%,100%{opacity:0.0}}
+@keyframes k21{0%,54%{opacity:0.2}58%,90%{opacity:1}96%,100%{opacity:0.2}}
+@keyframes k22{0%,57%{opacity:0.0}61%,90%{opacity:1}96%,100%{opacity:0.0}}
+@keyframes k23{0%,60%{opacity:0.2}64%,90%{opacity:1}96%,100%{opacity:0.2}}
+@keyframes k24{0%,63%{opacity:0.0}67%,90%{opacity:1}96%,100%{opacity:0.0}}
+@keyframes k25{0%,66%{opacity:0.2}70%,90%{opacity:1}96%,100%{opacity:0.2}}
+@keyframes k26{0%,69%{opacity:0.0}73%,90%{opacity:1}96%,100%{opacity:0.0}}
+@keyframes k27{0%,72%{opacity:0.2}76%,90%{opacity:1}96%,100%{opacity:0.2}}
+@keyframes k28{0%,75%{opacity:0.0}79%,90%{opacity:1}96%,100%{opacity:0.0}}
+@keyframes k29{0%,78%{opacity:0.2}82%,90%{opacity:1}96%,100%{opacity:0.2}}
+@keyframes k30{0%,81%{opacity:0.0}85%,90%{opacity:1}96%,100%{opacity:0.0}}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs>
+  <pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#26344A" stroke-width="1"/></pattern>
+</defs>
+<rect width="960" height="470" rx="16" fill="#1C2736"/>
+<rect width="960" height="470" rx="16" fill="url(#g)"/>
+<text x="32" y="40" text-anchor="start" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F2EBDD">How DevTeam works</text>
+<text x="32" y="62" text-anchor="start" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#8C9AAE">A Senior Architect runs the sprints, hires specialist agents and asks you at every key decision.</text>
+<g style="animation:k1 14s linear infinite"><rect x="32" y="150" width="130" height="54" rx="10" fill="#F2EBDD"/><text x="97.0" y="174" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C2736">Kickoff</text><text x="97.0" y="193" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1C2736" opacity="0.75">new or existing?</text></g>
+<text x="210" y="94" text-anchor="start" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#8C9AAE">NEW PRODUCT</text>
+<text x="210" y="268" text-anchor="start" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#8C9AAE">EXISTING PROJECT</text>
+<path d="M162 165 C185 165 185 130 210 130" fill="none" stroke="#8C9AAE" stroke-width="2.5" opacity="0.35"/>
+<path d="M162 165 C185 165 185 130 210 130" fill="none" stroke="#F2EBDD" stroke-width="2.5" style="stroke-dasharray:60;animation:k2 14s linear infinite"/>
+<path d="M162 190 C185 190 185 225 210 225" fill="none" stroke="#8C9AAE" stroke-width="2.5" opacity="0.35"/>
+<path d="M162 190 C185 190 185 225 210 225" fill="none" stroke="#F2EBDD" stroke-width="2.5" style="stroke-dasharray:60;animation:k3 14s linear infinite"/>
+<g style="animation:k4 14s linear infinite"><rect x="210" y="103" width="134" height="54" rx="10" fill="#F2EBDD"/><text x="277.0" y="127" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C2736">Discover</text><text x="277.0" y="146" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1C2736" opacity="0.75">research + PRD</text></g>
+<path d="M344 130 L408 130" fill="none" stroke="#8C9AAE" stroke-width="2.5" opacity="0.35"/>
+<path d="M344 130 L408 130" fill="none" stroke="#F2EBDD" stroke-width="2.5" style="stroke-dasharray:64;animation:k5 14s linear infinite"/>
+<g style="animation:k6 14s linear infinite"><rect x="368" y="122" width="16" height="16" transform="rotate(45 376 130)" fill="#E8833A" stroke="#1C2736" stroke-width="3"/></g>
+<g style="animation:k7 14s linear infinite"><rect x="408" y="103" width="134" height="54" rx="10" fill="#F2EBDD"/><text x="475.0" y="127" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C2736">Architect</text><text x="475.0" y="146" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1C2736" opacity="0.75">stack + security</text></g>
+<path d="M542 130 L606 130" fill="none" stroke="#8C9AAE" stroke-width="2.5" opacity="0.35"/>
+<path d="M542 130 L606 130" fill="none" stroke="#F2EBDD" stroke-width="2.5" style="stroke-dasharray:64;animation:k8 14s linear infinite"/>
+<g style="animation:k9 14s linear infinite"><rect x="566" y="122" width="16" height="16" transform="rotate(45 574 130)" fill="#E8833A" stroke="#1C2736" stroke-width="3"/></g>
+<g style="animation:k10 14s linear infinite"><rect x="606" y="103" width="134" height="54" rx="10" fill="#F2EBDD"/><text x="673.0" y="127" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C2736">Design</text><text x="673.0" y="146" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1C2736" opacity="0.75">2-3 directions</text></g>
+<g style="animation:k11 14s linear infinite"><rect x="210" y="198" width="530" height="54" rx="10" fill="#F2EBDD"/><text x="475.0" y="222" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C2736">Onboard</text><text x="475.0" y="241" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1C2736" opacity="0.75">audits code, security, UX and costs as they are: nothing changes</text></g>
+<path d="M740 130 C765 130 765 165 790 165" fill="none" stroke="#8C9AAE" stroke-width="2.5" opacity="0.35"/>
+<path d="M740 130 C765 130 765 165 790 165" fill="none" stroke="#F2EBDD" stroke-width="2.5" style="stroke-dasharray:70;animation:k12 14s linear infinite"/>
+<path d="M740 225 C765 225 765 190 790 190" fill="none" stroke="#8C9AAE" stroke-width="2.5" opacity="0.35"/>
+<path d="M740 225 C765 225 765 190 790 190" fill="none" stroke="#F2EBDD" stroke-width="2.5" style="stroke-dasharray:70;animation:k13 14s linear infinite"/>
+<g style="animation:k14 14s linear infinite"><rect x="756" y="140" width="16" height="16" transform="rotate(45 764 148)" fill="#E8833A" stroke="#1C2736" stroke-width="3"/></g>
+<g style="animation:k15 14s linear infinite"><rect x="756" y="199" width="16" height="16" transform="rotate(45 764 207)" fill="#E8833A" stroke="#1C2736" stroke-width="3"/></g>
+<g><rect x="899" y="31" width="18" height="18" transform="rotate(45 908 40)" fill="#E8833A"/></g>
+<text x="888" y="44" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#E8833A">decision point: the Architect recommends, you choose</text>
+<g style="animation:k16 14s linear infinite"><rect x="790" y="150" width="138" height="54" rx="10" fill="#E8833A"/><text x="859.0" y="174" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1C2736">Build sprints</text><text x="859.0" y="193" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1C2736" opacity="0.75">repeat</text></g>
+<rect x="32" y="318" width="896" height="124" rx="12" fill="none" stroke="#26344A" stroke-width="2"/>
+<text x="52" y="344" text-anchor="start" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#8C9AAE">EVERY BUILD SPRINT</text>
+<g style="animation:k17 14s linear infinite"><rect x="52" y="358" width="112" height="62" rx="9" fill="none" stroke="#E8833A" stroke-width="2"/><text x="108.0" y="384" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F2EBDD">Plan</text><text x="108.0" y="404" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8C9AAE">PM stories</text></g>
+<g style="animation:k18 14s linear infinite"><circle cx="162" cy="358" r="10" fill="#7FB685" stroke="#1C2736" stroke-width="3"/><path d="M158 358 l3 3 l5 -6" fill="none" stroke="#1C2736" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g style="animation:k19 14s linear infinite"><rect x="176" y="358" width="112" height="62" rx="9" fill="none" stroke="#F2EBDD" stroke-width="2"/><text x="232.0" y="384" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F2EBDD">Build</text><text x="232.0" y="404" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8C9AAE">frontend + backend</text></g>
+<g style="animation:k20 14s linear infinite"><circle cx="286" cy="358" r="10" fill="#7FB685" stroke="#1C2736" stroke-width="3"/><path d="M282 358 l3 3 l5 -6" fill="none" stroke="#1C2736" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g style="animation:k21 14s linear infinite"><rect x="300" y="358" width="112" height="62" rx="9" fill="none" stroke="#F2EBDD" stroke-width="2"/><text x="356.0" y="384" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F2EBDD">Code review</text><text x="356.0" y="404" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8C9AAE">reviewer</text></g>
+<g style="animation:k22 14s linear infinite"><circle cx="410" cy="358" r="10" fill="#7FB685" stroke="#1C2736" stroke-width="3"/><path d="M406 358 l3 3 l5 -6" fill="none" stroke="#1C2736" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g style="animation:k23 14s linear infinite"><rect x="424" y="358" width="112" height="62" rx="9" fill="none" stroke="#F2EBDD" stroke-width="2"/><text x="480.0" y="384" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F2EBDD">Security</text><text x="480.0" y="404" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8C9AAE">authN + authZ tests</text></g>
+<g style="animation:k24 14s linear infinite"><circle cx="534" cy="358" r="10" fill="#7FB685" stroke="#1C2736" stroke-width="3"/><path d="M530 358 l3 3 l5 -6" fill="none" stroke="#1C2736" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g style="animation:k25 14s linear infinite"><rect x="548" y="358" width="112" height="62" rx="9" fill="none" stroke="#F2EBDD" stroke-width="2"/><text x="604.0" y="384" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F2EBDD">UX gate</text><text x="604.0" y="404" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8C9AAE">clicks, scrolls, focus</text></g>
+<g style="animation:k26 14s linear infinite"><circle cx="658" cy="358" r="10" fill="#7FB685" stroke="#1C2736" stroke-width="3"/><path d="M654 358 l3 3 l5 -6" fill="none" stroke="#1C2736" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g style="animation:k27 14s linear infinite"><rect x="672" y="358" width="112" height="62" rx="9" fill="none" stroke="#F2EBDD" stroke-width="2"/><text x="728.0" y="384" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F2EBDD">Check guard</text><text x="728.0" y="404" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8C9AAE">no weakened tests</text></g>
+<g style="animation:k28 14s linear infinite"><circle cx="782" cy="358" r="10" fill="#7FB685" stroke="#1C2736" stroke-width="3"/><path d="M778 358 l3 3 l5 -6" fill="none" stroke="#1C2736" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g style="animation:k29 14s linear infinite"><rect x="796" y="358" width="112" height="62" rx="9" fill="none" stroke="#E8833A" stroke-width="2"/><text x="852.0" y="384" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F2EBDD">Commit</text><text x="852.0" y="404" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8C9AAE">you approve</text></g>
+<g style="animation:k30 14s linear infinite"><circle cx="906" cy="358" r="10" fill="#7FB685" stroke="#1C2736" stroke-width="3"/><path d="M902 358 l3 3 l5 -6" fill="none" stroke="#1C2736" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="908" y="344" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#E8833A">blocked until every check passes</text>
+</svg>
