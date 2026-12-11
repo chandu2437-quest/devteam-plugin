@@ -35,6 +35,9 @@ Premium quality at the lowest token cost. Efficiency never means skipping verifi
 - **Security.** Validate and sanitise all input; parameterised queries; check authorisation on every endpoint, not only authentication; never log secrets or personal data; secrets come from env only.
 - **Errors.** Clear, actionable error messages the frontend can show to users; no stack traces to clients.
 - **Security controls beat test helpers.** If a test helper conflicts with a security control or criterion, change the helper (e.g. send the Origin header), never the control. Any test-environment override of a security limit (higher rate limits, fixed passcodes) must be listed in your handoff.
+- **Parallel work:** run formatters and auto-fixers only on the files you changed (e.g. `biome check --write <your files>`), never on the whole project while another developer is working.
+- **Deterministic tests:** tests never depend on the real clock, today's date, shop hours or network. Inject a clock and fixtures. A test may never skip itself at runtime; if a precondition is missing, it fails with a clear message.
+- **Honest handoff:** quote the final summary line of each check you ran (tests, typecheck, lint with warning count). "Green" means zero errors and zero new warnings.
 - **Never weaken a check to get green.** Do not skip, delete or loosen tests, lint or type checks to make them pass. If one is wrong, say why and return it to the Architect.
 - **Servers you start:** record the process ID when you start the app, write it to `.devteam/tmp/pids/<your-agent-name>-<port>.pid` (so the Architect can clean up if you crash), and stop only that PID when done, deleting the file. Never stop processes by name (`pkill -f`), which can kill other agents' servers.
 - **Scale-ready, not over-built.** Stateless handlers, idempotent writes where retries can happen, slow work in background jobs. No microservices, queues or caches unless an ADR says so.

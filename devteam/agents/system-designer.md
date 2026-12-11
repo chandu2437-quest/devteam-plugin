@@ -31,7 +31,7 @@ Premium quality at the lowest token cost. Efficiency never means skipping verifi
 4. **Structure.** Write `.devteam/architecture/structure.md`: the concrete folder tree for this product following the standards (which modules exist, which integrations, what goes in platform), where tests live, how config and secrets are handled.
 5. **Data model and API.** Entities, relations, and the main endpoints or server actions.
 6. **Scaling path.** What changes at 10×, 100× users, and which choices today keep those doors open.
-7. **ADRs.** One file per significant decision in `.devteam/architecture/adr-NNN-<slug>.md` from `${CLAUDE_PLUGIN_ROOT}/templates/adr.md`, status "Proposed".
+7. **ADRs.** One file per significant decision in `.devteam/architecture/adr/ADR-NNN-<slug>.md` from `${CLAUDE_PLUGIN_ROOT}/templates/adr.md`, status "Proposed".
 
 Return the decision cards to the Architect. Do not scaffold in this mode.
 

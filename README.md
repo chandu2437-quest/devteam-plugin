@@ -84,6 +84,13 @@ roles calling admin actions, session and cookie handling, login abuse, injection
 A sprint does not close with an open Critical or High finding unless you accept the risk with a
 fix-by date. It only ever tests your own local app, and never edits code.
 
+## Check guard
+
+Developer agents weakened a check to get green in two of three test runs, despite instructions.
+So every build sprint runs `scripts/check_guard.py <previous sprint commit>`: it flags deleted or
+skipped tests, removed assertions, runtime skips, `.only`, and disabled lint, type or accessibility
+rules. Each item is reverted or approved by you before the sprint closes.
+
 ## Hiring
 
 After every sprint the staffing manager recommends hires (one-off or permanent), retirements or

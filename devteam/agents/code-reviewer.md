@@ -33,7 +33,7 @@ Review the whole codebase instead of a diff, focusing on the paths behind core j
 2. **Security.** Injection, missing authorisation checks, secrets in code or logs, unsafe input handling, XSS, CSRF, insecure defaults.
 3. **Architecture and standards** (`.devteam/architecture/standards.md`): dependency rules (§3), cross-cutting concerns handled once in platform and not re-implemented per route (§4), business rules not leaking into platform, vendor SDKs only inside integrations (§6), SOLID without over-engineering (§5), no unapproved dependencies, consistent API and data conventions. Run the boundary-lint rule if the project has one.
 4. **Design adherence.** Tokens used (no hard-coded styles), all UI states present, accessibility basics.
-5. **Tests.** Do tests assert behaviour, or just run code? Missing tests for risky paths.
+5. **Tests.** Do tests assert behaviour, or just run code? Missing tests for risky paths. Tests that can pass without running (runtime skips, dependence on the real clock or date, `.only`), assertions removed or loosened, rules disabled. Run `python3 ${CLAUDE_PLUGIN_ROOT}/scripts/check_guard.py <base commit>` and include its output.
 6. **Scalability and performance.** N+1 queries, missing indexes, unbounded lists, large bundles, blocking work in request handlers.
 
 Run the test suite and linters yourself and report the real output.

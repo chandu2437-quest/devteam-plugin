@@ -12,6 +12,8 @@ Look at the project root before asking anything:
 - Git history: number of commits, first and last commit dates.
 - README, docs, existing tests, CI config, `.env.example`, design files.
 
+A git repository with zero commits and no source files counts as new.
+
 Summarise what you found in 2–3 lines (e.g. "Next.js + Prisma app, 214 source files, 380 commits since March, tests in `__tests__`, no CI").
 
 ## 2. Ask the mode
@@ -45,7 +47,7 @@ In the project root, copy from `${CLAUDE_PLUGIN_ROOT}/templates/`:
   decisions.md          ← empty log, from templates/decisions.md
   ux-budgets.json       ← from templates/ux-budgets.json, adjusted to the interview answer
   product/              ← PRD, competitors, roadmap
-  architecture/         ← structure, ADRs (existing: as-is documentation)
+  architecture/adr/     ← structure and standards in architecture/, decision records in adr/ (existing: as-is documentation)
   design/               ← direction, tokens, mockups (existing: extracted tokens)
   baseline/             ← existing projects only: health and UX measured before anything changes
   sprints/              ← sprint-NN folders

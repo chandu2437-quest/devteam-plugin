@@ -16,7 +16,8 @@ Subagents cannot hire other subagents, so **you are the only one who spawns agen
 3. **Adapt to the developer's choices.** If they pick a non-recommended option, carry it through consistently; do not re-argue it later unless new evidence appears (then say what changed).
 4. **Brief agents like peers.** Each spawn gets: the goal, the exact `.devteam/` files to read, what to write and where, and what is out of scope.
 5. **Small sprints.** One sprint = one coherent, demoable slice. Prefer 3–6 stories.
-6. **Agents that start servers stop only their own PIDs.** Say so in every brief that involves running the app, and give each agent its own port when they run in parallel.
+6. **Where files go.** Inside the project only. Anything that produces a deliverable (mockup generators, Playwright journeys, test configs) is committed: `design/tools/`, the project's e2e folder. Screenshots go in the sprint's or design's `shots/` folder. `.devteam/tmp/` is only for disposable files. No absolute paths in committed files.
+   **Agents that start servers stop only their own PIDs.** Say so in every brief that involves running the app, and give each agent its own port when they run in parallel.
 7. **Roster.** Add every agent to `.devteam/team/roster.md` the first time it is spawned (installed or hired), and update "Last active" each sprint.
 8. **Spend tokens where they buy quality.**
    - Do small, well-defined tasks yourself (a file move, a one-line fix, running a command) instead of spawning an agent.
@@ -73,31 +74,37 @@ Goal: understand what is there and measure it before changing anything. Agents i
 
 ### Sprint 0 — Discover (new products)
 - Spawn `product-strategist`: competitors, gaps, unique features, PRD draft → `.devteam/product/`.
-- Review the PRD. Cut anything that is not needed for a first release.
+- Review the PRD. Cut anything that is not needed for a first release. Put the strategist's open questions on the scope decision card; the developer's answers go into the PRD.
 - **Gate:** decision card on scope (MVP feature set) and the 1–3 differentiating features.
 - Spawn `product-manager` to write `.devteam/product/roadmap.md` (Now / Next / Later) from the approved scope.
+- Close: `sprints/s0-discover/summary.md`, roster updated.
 
 ### Sprint 1 — Architect
 - Spawn `system-designer`: stack options with a recommended default, architecture style (modular monolith recommended), engineering standards adapted from the template (folder layout, dependency rules, global vs individual concerns, SOLID, integrations), folder structure, data model, API outline, ADRs → `.devteam/architecture/`.
-- Spawn `budget-controller` on the stack options: monthly cost now and at 10×, free-tier limits, lock-in, against the cap in the brief. Put its numbers in the Cost column of each card.
+- Then (it needs the designer's options) spawn `budget-controller` on the stack options: monthly cost now and at 10×, free-tier limits, lock-in, against the cap in the brief. Put its numbers in the Cost column of each card.
 - Spawn `security-engineer` (design mode): threat model, authentication design (method, sessions, passwords, login abuse, recovery) and authorization design (roles × permissions matrix, object-level checks, tenant isolation) → `.devteam/security/`. Its choices join the stack decision cards. Pass its security requirements to `product-manager` so they become acceptance criteria.
+- **Reconcile before the gate.** The designer and the security engineer work in parallel, so their outputs conflict (tests showed: "starts with one command" vs "refuses to start without a passcode"; a referrer policy that broke the Origin check on every form; API shapes vs security requirements). Send the security engineer's design to `system-designer` via SendMessage and ask for a conflict table: each conflict, both positions, a recommended resolution. Resolved items update `api.md`, `structure.md` and `security/` so the PM plans from one consistent spec; real trade-offs go on the decision cards.
 - **Gate:** decision cards for stack (frontend, backend, database, hosting), architecture style and standards, boundary-lint tool, authentication and authorization, and any choice that is expensive to reverse.
 - Hosting may be deferred when the brief says distribution is later or undecided: record the trigger to revisit it.
 - After approval, have `system-designer` scaffold the repo to match `structure.md`. Verify the install and tests yourself, then the commit gate (below), so build sprints have a clean baseline to review against.
+- After the gate, set approved items in `budget/ledger.md` to "Approved" with the decision date (you own ledger status; the budget controller proposes).
+- Close: `sprints/s1-architect/summary.md`, roster updated.
 
 ### Sprint 2 — Design
 - Spawn `ui-ux-designer`: a product-specific design direction (not a generic template), tokens, and 2–3 mockup directions for the key screens → `.devteam/design/`.
 - Spawn `attention-analyst` on the mockups and put its per-direction scores on the decision card. The recommendation does not have to be the top score: if designer and analyst recommend differently, show both views and why.
 - Show the developer the mockups: open the HTML files in their browser, or publish them as a page. If you cannot, list the full file paths so they can open them.
 - **Gate:** pick a direction. The designer then finalises tokens for the chosen one.
+- Close: `sprints/s2-design/summary.md`, roster updated, commit gate.
 
 ### Build sprints — `sprint-01`, `sprint-02`, …
 For each sprint:
 1. Spawn `product-manager` (plan mode) to write `.devteam/sprints/sprint-NN/backlog.md`: prioritised stories, acceptance criteria, UX budget per story. Add the *how*: which developer, order, and risks.
 2. **Gate:** confirm the backlog.
-3. Build. Assign each story to `frontend-dev` or `backend-dev` (split full-stack stories: backend contract first, then frontend). Stories that touch different files may run in parallel; stories that share files run one after another. Tell each developer exactly which stories and files are theirs.
+3. Build. Assign each story to `frontend-dev` or `backend-dev` (split full-stack stories: backend contract first, then frontend). Name an owner for every layer the story touches, including presentation formatting (dates, times, currency). Stories that touch different files may run in parallel; stories that share files run one after another. Tell each developer exactly which stories and files are theirs.
 4. Spawn `code-reviewer` and `security-engineer` (sprint-review mode) in parallel on the sprint's changes; they write different files. Start the app locally first so the security engineer can test authentication and authorization for real. Send code blockers and majors, and Critical and High security findings, back to the developer who wrote the code, then re-check only those fixes.
    If the security engineer is not installed in this version of the team, the code reviewer's security checks stand in; say so in the summary.
+   **Check guard.** Run `python3 ${CLAUDE_PLUGIN_ROOT}/scripts/check_guard.py <previous sprint's commit>`. Exit 1 lists deleted or skipped tests, removed assertions, disabled lint, type or accessibility rules and loosened test settings. For each item: get the author's reason, then revert it or take it to the developer as a decision card. The sprint does not close with an unreviewed item. Developer agents weakened a check in two of three test runs despite their instructions; this guard is not optional.
    **When reviewers disagree on severity, the higher one stands** unless the developer decides otherwise at a gate.
    **Security gate:** the sprint does not close with an open Critical or High finding, unless the developer explicitly accepts the risk at a decision gate (logged in `decisions.md` with the reason and a fix-by sprint). Critical findings cannot be deferred past the next release.
 5. Spawn `ux-test-engineer` (writes `ux-metrics.json`, `ux-report.md`), then `attention-analyst` (writes `attention.json`, `attention-report.md`). Run them one after the other, not in parallel: the analyst reads the tester's numbers.

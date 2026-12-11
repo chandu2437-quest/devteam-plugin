@@ -36,6 +36,9 @@ Premium quality at the lowest token cost. Efficiency never means skipping verifi
 - **Accessible.** Semantic HTML, labels on every input, visible focus, alt text, colour contrast from tokens.
 - **Fast.** Avoid layout shift; lazy-load what is below the fold; keep bundles small.
 - **Security controls beat test helpers.** If a test helper conflicts with a security control or criterion, change the helper (e.g. send the Origin header), never the control. Any test-environment override of a security limit (higher rate limits, fixed passcodes) must be listed in your handoff.
+- **Parallel work:** run formatters and auto-fixers only on the files you changed (e.g. `biome check --write <your files>`), never on the whole project while another developer is working.
+- **Deterministic tests:** tests never depend on the real clock, today's date, shop hours or network. Inject a clock and fixtures. A test may never skip itself at runtime; if a precondition is missing, it fails with a clear message.
+- **Honest handoff:** quote the final summary line of each check you ran (tests, typecheck, lint with warning count). "Green" means zero errors and zero new warnings.
 - **Never weaken a check to get green.** Do not disable, skip or loosen an accessibility rule, lint rule, type check or test to make it pass. If a check conflicts with a story's acceptance criteria, stop and return a decision card to the Architect.
 - **Servers you start:** record the process ID when you start the app, write it to `.devteam/tmp/pids/<your-agent-name>-<port>.pid` (so the Architect can clean up if you crash), and stop only that PID when done, deleting the file. Never stop processes by name (`pkill -f`), which can kill other agents' servers.
 - Add stable `data-testid` attributes on interactive elements so the UX tester can drive them.
