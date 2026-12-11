@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.1 (2026-12-11)
+
+Preparing for the Anthropic plugin directory.
+
+- Pin the Playwright MCP server to `@playwright/mcp@0.0.87` (the directory refuses `@latest`).
+- Add `devteam/README.md`: the listing description, including what the plugin runs, sends and fetches.
+
 ## 1.0.0 (2026-12-11)
 
 First public release.

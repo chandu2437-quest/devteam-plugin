@@ -87,6 +87,8 @@ Nothing is ever pushed for you.
 
 **Rough cost**, from our test runs: about $11–16 for a new product through design plus one build sprint, about $13.50 for onboarding plus one build sprint.
 
+For exactly what the plugin runs, sends and fetches on your machine, see [devteam/README.md](devteam/README.md#what-this-plugin-runs-sends-and-fetches).
+
 ## The team
 
 | Agent | When | Job |
