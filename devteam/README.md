@@ -15,6 +15,13 @@ partly built codebases.
 
 Needs Node.js for the browser automation the UX tester uses.
 
+Adding the marketplace only makes DevTeam available; the second command installs it. You need both.
+
+> **"Unknown command: /devteam:kickoff"?** The plugin isn't installed or isn't loaded yet.
+> 1. Run `/plugin install devteam@devteam-marketplace` (adding the marketplace alone is not enough).
+> 2. Check it's listed and enabled: `claude plugin list` in a terminal, or open `/plugin` in Claude Code.
+> 3. Still unknown? Start a new Claude Code session in your project folder so it loads the plugin.
+
 ## How to use it
 
 1. Open Claude Code in your project folder, empty or existing, and run `/devteam:kickoff`. It looks at

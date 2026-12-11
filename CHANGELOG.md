@@ -6,6 +6,7 @@ Preparing for the Anthropic plugin directory.
 
 - Pin the Playwright MCP server to `@playwright/mcp@0.0.87` (the directory refuses `@latest`).
 - Add `devteam/README.md`: the listing description, including what the plugin runs, sends and fetches.
+- Install troubleshooting note in both READMEs: adding the marketplace is not enough; install the plugin too.
 
 ## 1.0.0 (2026-12-11)
 

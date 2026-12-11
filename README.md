@@ -38,6 +38,13 @@ You need Claude Code and Node.js (for the Playwright browser the UX tester uses)
 /plugin install devteam@devteam-marketplace
 ```
 
+Adding the marketplace only makes DevTeam available; the second command installs it. You need both.
+
+> **"Unknown command: /devteam:kickoff"?** The plugin isn't installed or isn't loaded yet.
+> 1. Run `/plugin install devteam@devteam-marketplace` (adding the marketplace alone is not enough).
+> 2. Check it's listed and enabled: `claude plugin list` in a terminal, or open `/plugin` in Claude Code.
+> 3. Still unknown? Start a new Claude Code session in your project folder so it loads the plugin.
+
 To try a local copy instead: `claude --plugin-dir ./devteam`.
 
 ### 2. Kick off
