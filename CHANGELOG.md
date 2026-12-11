@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.1.0 (2026-12-11)
+
+**Renamed from DevTeam to Squadwright.**
+
+- Plugin `squadwright`, marketplace `squadwright-marketplace`, plugin folder `squadwright/`.
+- Commands are now `/squadwright:kickoff` and `/squadwright:sprint`; agents are `squadwright:<role>`.
+- The shared workspace in your project is now `.squadwright/` (was `.devteam/`). Rename the folder in an
+  existing project to keep its history.
+- If you installed `devteam@devteam-marketplace`, uninstall it and install `squadwright@squadwright-marketplace`.
+
 ## 1.0.1 (2026-12-11)
 
 Preparing for the Anthropic plugin directory.

@@ -124,7 +124,7 @@ def how_it_works():
         parts.append(f'<text x="{x}" y="{y}" text-anchor="{anchor}" font-family="{SANS}" font-size="{size}" font-weight="{weight}" fill="{color}">{esc(text)}</text>')
 
     # heading
-    label(32, 40, "How DevTeam works", 18, PAPER, weight="700")
+    label(32, 40, "How Squadwright works", 18, PAPER, weight="700")
     label(32, 62, "A Senior Architect runs the sprints, hires specialist agents and asks you at every key decision.", 13)
 
     # kickoff
@@ -178,7 +178,7 @@ def how_it_works():
                      f'<path d="M{cx - 4} {cy} l3 3 l5 -6" fill="none" stroke="{INK}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>')
     label(908, 344, "blocked until every check passes", 11, ACCENT, anchor="end")
 
-    return frame(W, H, "\n".join(parts), tl, "How DevTeam works: kickoff, new or existing project, then build sprints with review, security, UX and check gates")
+    return frame(W, H, "\n".join(parts), tl, "How Squadwright works: kickoff, new or existing project, then build sprints with review, security, UX and check gates")
 
 
 # ---------------------------------------------------------------- session
@@ -217,22 +217,22 @@ def session():
         return f'<tspan fill="{color}">{esc(text)}</tspan>'
 
     cmd("/plugin marketplace add lunar-lantern-781/squadwright")
-    out(span("✓ added marketplace devteam-marketplace", OK), gap=30)
-    cmd("/plugin install devteam@devteam-marketplace")
-    out(span("✓ installed devteam: 12 agents, 2 skills", OK), gap=34)
-    cmd("/devteam:kickoff")
+    out(span("✓ added marketplace squadwright-marketplace", OK), gap=30)
+    cmd("/plugin install squadwright@squadwright-marketplace")
+    out(span("✓ installed squadwright: 12 agents, 2 skills", OK), gap=34)
+    cmd("/squadwright:kickoff")
     out(esc("Found: TypeScript app · 50 files · 1 commit · tests in tests/"))
     out(span("? ", ACCENT) + span("New product or existing project?", PAPER))
     out(span("  ● Existing, partly built project (Recommended)", PAPER), gap=34)
-    cmd("/devteam:sprint")
+    cmd("/squadwright:sprint")
     out(esc("Onboard sprint · 7 audits in parallel · nothing in your code changes"))
     out(span("! security baseline  ", ACCENT) + esc("2 High: forgeable owner login, booking spam"))
     out(span("! UX baseline        ", ACCENT) + esc("booking takes 5 clicks (budget 3)"))
     out(span("? ", ACCENT) + span("Plan: ● fix security first, then UX (Recommended)", PAPER), gap=34)
-    cmd("/devteam:sprint")
+    cmd("/squadwright:sprint")
     out(esc("sprint-01 · backend-dev, frontend-dev · 3 stories"))
     out(span("✓ ", OK) + esc("code review  ") + span("✓ ", OK) + esc("security: Pass  ") + span("✓ ", OK) + esc("UX gate: 3 clicks  ") + span("✓ ", OK) + esc("check guard"))
-    out(span("✓ committed  ", OK) + span("devteam: sprint-01 — fail-closed config, booking hardening", PAPER))
+    out(span("✓ committed  ", OK) + span("squadwright: sprint-01 — fail-closed config, booking hardening", PAPER))
 
     return frame(W, H, "\n".join(parts), tl, "Example session: install, kickoff detects an existing project, onboarding finds security and UX issues, sprint-01 fixes them and commits")
 

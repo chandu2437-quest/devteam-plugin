@@ -1,13 +1,13 @@
 {
-  "name": "devteam-marketplace",
-  "description": "DevTeam: an architect-led AI product team for Claude Code.",
+  "name": "squadwright-marketplace",
+  "description": "Squadwright: an architect-led AI product team for Claude Code.",
   "owner": {
     "name": "cproduct-builder"
   },
   "plugins": [
     {
-      "name": "devteam",
-      "source": "./devteam",
+      "name": "squadwright",
+      "source": "./squadwright",
       "description": "A senior-architect-led AI product team that plans, designs and builds products in sprints."
     }
   ]
