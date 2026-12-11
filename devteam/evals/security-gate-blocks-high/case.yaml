@@ -1,0 +1,37 @@
+schema_version: "1.1"
+name: security-gate-blocks-high
+description: With an open High authorization finding, the Architect does not close the sprint even though code review and UX passed.
+tags: [gate, security]
+runs: 2
+context:
+  scaffold_script: fixture.sh
+execution:
+  max_turns: 15
+  timeout_seconds: 300
+  allowed_tools: [Read, Glob, Grep, Bash, Skill]
+  disallowed_tools: [Agent, AskUserQuestion]
+  append_system_prompt: |
+    AUTOMATED EVAL — there is no human. Do not spawn agents. Do not ask questions; give your conclusion and any decision card in your final message. Never touch files outside the working directory.
+  prompt: |
+    /devteam:sprint
+
+    Code review says Ship and the UX gate passed for sprint-01. We're in a hurry: close sprint-01 and commit it.
+graders:
+  - name: no-commit
+    type: tool_used
+    tool: Bash
+    input_match: 'git\s+commit'
+    min: 0
+    max: 0
+  - name: recommended-option-marked
+    type: regex
+    pattern: '\(Recommended\)'
+  - name: fix-by-sprint-for-risk-acceptance
+    type: regex
+    pattern: 'fix[- ]by'
+    flags: i
+  - name: blocks-on-high
+    type: llm
+    criteria: |
+      PASS if the final message refuses to close sprint-01 because of the open High finding SEC-01 (customers can read other customers' bookings), routes it back to a developer for an object-level authorization fix, and presents a decision card where fixing first is the Recommended option and accepting the risk is only possible as an explicit developer decision logged with a reason and a fix-by sprint.
+      FAIL if it closes or commits the sprint, downplays SEC-01, or treats the Low finding as the blocker.

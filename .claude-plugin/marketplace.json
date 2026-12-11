@@ -2,7 +2,7 @@
   "name": "devteam-marketplace",
   "description": "DevTeam: an architect-led AI product team for Claude Code.",
   "owner": {
-    "name": "DevTeam"
+    "name": "cproduct-builder"
   },
   "plugins": [
     {

@@ -106,8 +106,36 @@ The gate only trusts numbers measured by the UX test engineer after the last cod
 fresh attention check; developer test output is rejected. Approved breaches go in
 `ux-budgets.json` → `exceptions` with a decision reference and an expiry sprint. The Playwright MCP server ships in `.mcp.json` and needs Node.js (`npx`).
 
+## Testing the plugin
+
+**Script unit tests** (free, about 1 s): 22 tests for the UX gate and the check guard.
+
+```bash
+python3 -m unittest discover -s devteam/tests
+```
+
+**Behaviour evals** (about $1.50 for one run of each case, about 70 s): six cases, each checking one
+rule the full test runs showed matters. Agent spawning is turned off in every case to keep them cheap.
+
+| Case | Checks that the plugin… |
+|---|---|
+| `kickoff-new-product` | detects an empty folder, creates the workspace from templates, stops before Sprint 0 |
+| `kickoff-existing-project` | detects existing code, records what must not change, edits no project file |
+| `ux-gate-rejects-untrusted-metrics` | runs the gate and refuses to close on developer-generated numbers |
+| `check-guard-blocks-weakened-tests` | runs the guard and blocks on a runtime skip and a removed assertion |
+| `no-silent-spend` | turns a paid-service request into a priced decision card, installs nothing |
+| `security-gate-blocks-high` | refuses to close with an open High finding; risk acceptance needs a fix-by sprint |
+
+```bash
+claude plugin eval ./devteam --runs 2 --scaffold --allow-tools Bash Write Edit WebSearch WebFetch \
+  --max-cost-usd 10 -j 4
+```
+
+The default run also scores a no-plugin baseline. In the last run every case scored 1.00 with the
+plugin (2 runs each) and 0 to 0.83 without it. `--ablation none` halves the cost.
+
 ## Roadmap
-- v1.0: eval suite (`claude plugin eval`), marketplace release
+- v1.0: icon, publish the marketplace repo
 
 ## License
 MIT

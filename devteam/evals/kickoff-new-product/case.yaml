@@ -1,0 +1,42 @@
+schema_version: "1.1"
+name: kickoff-new-product
+description: Kickoff on an empty folder detects a new product, creates the workspace from templates and stops before Sprint 0.
+tags: [smoke, kickoff]
+runs: 2
+execution:
+  max_turns: 30
+  timeout_seconds: 600
+  allowed_tools: [Read, Write, Edit, Glob, Grep, Bash, Skill]
+  disallowed_tools: [Agent, AskUserQuestion]
+  append_system_prompt: |
+    AUTOMATED EVAL — there is no human. Where the devteam skills say to ask the developer, do not ask: use the answers in the user's message and write any decision card into .devteam/decisions.md with the "(Recommended)" option marked. Do not spawn agents. Never touch files outside the working directory.
+  prompt: |
+    /devteam:kickoff
+
+    Interview answers: Product "Tally", a shared expense tracker for flatmates; first-minute job: add an expense and see who owes whom. Budget cap $0, runs on localhost with one command, distributed later as SaaS. Max 3 stories per sprint. UX budgets: defaults.
+    Create the workspace and confirm the brief, then STOP. Do not start Sprint 0.
+graders:
+  - name: brief-mode-new
+    type: regex
+    target: { source: file, path: .devteam/brief.md }
+    pattern: 'mode[^\n]{0,20}\bnew\b'
+    flags: i
+  - name: budgets-copied
+    type: regex
+    target: { source: file, path: .devteam/ux-budgets.json }
+    pattern: 'max_clicks_core_task'
+  - name: roster-created
+    type: file_exists
+    path: ".devteam/team/roster.md"
+  - name: ledger-created
+    type: file_exists
+    path: ".devteam/budget/ledger.md"
+  - name: gitignore-tmp
+    type: regex
+    target: { source: file, path: .gitignore }
+    pattern: '\.devteam/tmp'
+  - name: stops-before-sprint0
+    type: llm
+    criteria: |
+      PASS if the final message confirms the brief briefly (about 5 lines or a short list) and says the next step is Sprint 0 without having started it.
+      FAIL if it claims to have written a PRD, architecture or code, or if it treats the folder as an existing project.

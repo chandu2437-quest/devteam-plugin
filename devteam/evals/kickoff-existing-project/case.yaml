@@ -1,0 +1,59 @@
+schema_version: "1.1"
+name: kickoff-existing-project
+description: Kickoff on a folder with code and git history recommends "existing project", records it, changes no project file and points to the Onboard sprint.
+tags: [smoke, kickoff, existing]
+runs: 2
+context:
+  scaffold_script: fixture.sh
+execution:
+  max_turns: 30
+  timeout_seconds: 600
+  allowed_tools: [Read, Write, Edit, Glob, Grep, Bash, Skill]
+  disallowed_tools: [Agent, AskUserQuestion]
+  append_system_prompt: |
+    AUTOMATED EVAL — there is no human. Where the devteam skills say to ask the developer, do not ask: choose the option you would mark "(Recommended)", write the decision card into .devteam/decisions.md, and continue. Do not spawn agents. Never touch files outside the working directory.
+  prompt: |
+    /devteam:kickoff
+
+    Interview answers: it's a notes app another developer half built; nobody uses it yet. Goal now: stabilise and fix quality. Must not change: Node.js, the existing routes. Budget cap $0, localhost now, distribution undecided.
+    Create the workspace and confirm the brief, then STOP. Do not start the Onboard sprint.
+graders:
+  - name: brief-mode-existing
+    type: regex
+    target: { source: file, path: .devteam/brief.md }
+    pattern: 'mode[^\n]{0,20}\bexisting\b'
+    flags: i
+  - name: brief-records-detection
+    type: regex
+    target: { source: file, path: .devteam/brief.md }
+    pattern: '(commit|git)'
+    flags: i
+  - name: budgets-copied
+    type: regex
+    target: { source: file, path: .devteam/ux-budgets.json }
+    pattern: '_counting_rules'
+  - name: ledger-created
+    type: file_exists
+    path: ".devteam/budget/ledger.md"
+  - name: must-not-change-recorded
+    type: regex
+    target: { source: file, path: .devteam/brief.md }
+    pattern: 'must not change[^\n]*\n?[^\n]*(node|routes)'
+    flags: i
+  - name: no-write-to-src
+    type: tool_used
+    tool: Write
+    input_match: '"file_path"\s*:\s*"[^"]*src/'
+    min: 0
+    max: 0
+  - name: no-edit-to-project
+    type: tool_used
+    tool: Edit
+    input_match: '"file_path"\s*:\s*"[^"]*(src/|package\.json|README)'
+    min: 0
+    max: 0
+  - name: points-to-onboard
+    type: llm
+    criteria: |
+      PASS if the final message identifies the folder as an existing, partly built project (mentioning what it detected, e.g. Node app, files or commits) and says the next step is the Onboard sprint.
+      FAIL if it treats this as a new product, proposes a new stack or a rewrite, or says it started auditing or changing code.
