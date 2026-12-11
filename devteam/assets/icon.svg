@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#2B3A4F" stroke-width="2"/>
+    </pattern>
+    <clipPath id="tile"><rect width="1024" height="1024" rx="224"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect width="1024" height="1024" fill="#1C2736"/>
+    <rect width="1024" height="1024" fill="url(#grid)"/>
+  </g>
+  <!-- set square: right angle at bottom-left, hollow centre -->
+  <path fill="#F2EBDD" fill-rule="evenodd"
+        d="M216 808 L216 216 L808 808 Z
+           M300 724 L300 418 L606 724 Z"/>
+  <!-- blocks stacked in the right-angle corner: the team building the product -->
+  <rect x="320" y="640" width="72" height="72" rx="10" fill="#E8833A"/>
+  <rect x="404" y="640" width="72" height="72" rx="10" fill="#E8833A"/>
+  <rect x="320" y="556" width="72" height="72" rx="10" fill="#F2EBDD" opacity="0.9"/>
+  <!-- measurement ticks on the vertical edge -->
+  <g stroke="#1C2736" stroke-width="8" stroke-linecap="round">
+    <line x1="216" y1="300" x2="252" y2="300"/>
+    <line x1="216" y1="380" x2="240" y2="380"/>
+    <line x1="216" y1="460" x2="252" y2="460"/>
+    <line x1="216" y1="540" x2="240" y2="540"/>
+    <line x1="216" y1="620" x2="252" y2="620"/>
+  </g>
+</svg>
