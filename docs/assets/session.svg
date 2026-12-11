@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="580" viewBox="0 0 960 580" role="img" aria-label="Example session: install, kickoff detects an existing project, onboarding finds security and UX issues, sprint-01 fixes them and commits">
 <title>Example session: install, kickoff detects an existing project, onboarding finds security and UX issues, sprint-01 fixes them and commits</title>
 <style>
-@keyframes k1{0%,2%{width:0}14%,92%{width:496px}97%,100%{width:0}}
+@keyframes k1{0%,2%{width:0}14%,92%{width:479px}97%,100%{width:0}}
 @keyframes k2{0%,2%{opacity:0.0}3%,92%{opacity:1}97%,100%{opacity:0.0}}
 @keyframes k3{0%,16%{opacity:0.0}17%,92%{opacity:1}97%,100%{opacity:0.0}}
 @keyframes k4{0%,18.2%{width:0}30.2%,92%{width:461px}97%,100%{width:0}}
@@ -35,7 +35,7 @@
 <circle cx="44" cy="20" r="6" fill="#E8B23A"/>
 <circle cx="64" cy="20" r="6" fill="#7FB685"/>
 <text x="480.0" y="25" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8C9AAE">claude: example session (existing project)</text>
-<clipPath id="c1"><rect x="40" y="60" height="22" style="animation:k1 24s steps(57, end) infinite" width="496"/></clipPath>
+<clipPath id="c1"><rect x="40" y="60" height="22" style="animation:k1 24s steps(55, end) infinite" width="479"/></clipPath>
 <g style="animation:k2 24s linear infinite"><text x="40" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#E8833A" clip-path="url(#c1)">&gt; <tspan fill="#F2EBDD">/plugin marketplace add lunar-lantern-781/squadwright</tspan></text></g>
 <text x="57.2" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8C9AAE" style="animation:k3 24s linear infinite" xml:space="preserve"><tspan fill="#7FB685">✓ added marketplace squadwright-marketplace</tspan></text>
 <clipPath id="c2"><rect x="40" y="118" height="22" style="animation:k4 24s steps(53, end) infinite" width="461"/></clipPath>
